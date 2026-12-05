@@ -1,0 +1,17 @@
+{
+  "name": "document-intelligence-risk-assessment",
+  "version": "1.0.0",
+  "description": "Extract technical text with OCR, review explainable risk predictions, and update a Naive Bayes classifier through reviewer feedback.",
+  "scripts": {
+    "start": "node server.mjs",
+    "capture": "node capture.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
